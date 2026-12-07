@@ -18,8 +18,7 @@
   },
         {
     "destination": "https://sbgb.pages.dev/ବହି/ଖାତା/ପ୍ରବନ୍ଧ-ମାଳା.json",
-    "version": 1,
-    "new": "yes"
+    "version": 2
   },
       {
     "destination": "https://sbgb.pages.dev/ବହି/ଖାତା/କଥା-ଭିତରେ-କଥା.json",
@@ -28,16 +27,19 @@
   },
         {
     "destination": "https://sbgb.pages.dev/ବହି/ଖାତା/ପ୍ରତିଶବ୍ଦ-ଭଣ୍ଡାର.json",
-    "version": 3,
-    "new": "yes"
+    "version": 4
   },
   {
     "destination": "https://sbgb.pages.dev/ବହି/ଖାତା/ଚାଲ-ଦେବା-ଭାଷଣ.json",
-    "version": 2
+    "version": 3
   },
     {
     "destination": "https://sbgb.pages.dev/ବହି/ଖାତା/HasaKhusiGapa.json",
-    "version": 5,
+    "version": 6
+  },
+      {
+    "destination": "https://sbgb.pages.dev/ବହି/ଖାତା/ଲକ୍ଷ୍ମୀ-ପୁରାଣ.json",
+    "version": 1,
     "new": "yes"
   },
     {
